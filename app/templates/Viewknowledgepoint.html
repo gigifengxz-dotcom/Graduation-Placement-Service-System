@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>View knowledge point</title>
+	<style>
+        body {
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+			justify-content: center;
+			height: 100vh;
+			margin: 0;
+			font-size: 50px;
+        }
+		.container {
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+			justify-content: center;
+			background-color: white;
+			padding: 20px;
+			margin-top: 50px;
+			width: 400px;
+			height: auto;
+			border-radius: 10px;
+			box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.2);
+			background-color: #F2F2F2;
+		}
+		h1 {
+			font-size: 40px;
+			font-weight: bold;
+			margin: 0 0 20px;
+			text-align: center;
+		}
+		label {
+			display: block;
+			font-size: 16px;
+			font-weight: bold;
+			margin-bottom: 10px;
+		}
+		select {
+			font-size: 16px;
+			padding: 10px;
+			width: 100%;
+			border: none;
+			border-radius: 5px;
+			box-shadow: 0 0 3px rgba(0,0,0,0.3);
+			background-color: #f9f9f9;
+			margin-bottom: 20px;
+		}
+		button {
+			height: 50px;
+			width: 150px;
+			margin-top: 50px;
+			font-size: 30px;
+			background-color: #4CAF50;
+			color: white;
+			border: none;
+			border-radius: 10px;
+			cursor: pointer;
+		}
+		button:hover {
+			background-color: #3E8E41;
+		}
+	</style>
+</head>
+<body>
+	<h1>Knowledge point</h1>
+	<div class="container">
+		<form>
+			<label for="knowledge_point">Select a knowledge point:</label>
+			<select id="knowledge_point" name="knowledge">
+		        {% for k in knowledge_list %}
+		          <option value="{{ k }}">{{ k }}</option>
+		        {% endfor %}
+			</select>
+			<button type="submit">View</button>
+		</form>
+	</div>
+</body>
+</html>

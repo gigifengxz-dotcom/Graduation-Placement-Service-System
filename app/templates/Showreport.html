@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Show Report</title>
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            font-size: 30px;
+        }
+        #report-container {
+            width: 80%;
+            height: 60vh;
+            border: 2px solid black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        button {
+            height: 50px;
+            width: 150px;
+            margin-top: 50px;
+            font-size: 30px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #3E8E41;
+        }
+    </style>
+</head>
+<body>
+    <h1>Show Report</h1>
+    <div id="report-container">
+        {% for year in data %}
+          <p><b>university_name :{{ data[0][0] }} , program: {{data[0][1]}} , Nums: {{data[0][2]}}</b></p>
+        {% endfor %}
+    </div>
+    <button onclick="window.location.href = '/'">Back</button>
+</body>
+</html>

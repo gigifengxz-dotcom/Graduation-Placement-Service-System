@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Show knowledge point</title>
+</head>
+<style>
+        body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            font-size: 30px;
+        }
+        button {
+            height: 50px;
+            width: 150px;
+            margin-top: 50px;
+            font-size: 30px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #3E8E41;
+        }
+</style>
+<body>
+	<h1>Knowledge point</h1>
+	<div>
+		{{ knowledge_point_content }}
+	</div>
+	<button onclick="window.location.href = '/'">Back</button>
+</body>
+</html>

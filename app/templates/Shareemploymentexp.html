@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Share Employment Experience</title>
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            font-size: 30px;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin: 20px 0;
+        }
+        label {
+            margin-bottom: 10px;
+        }
+        textarea {
+            width: 400px;
+            height: 200px;
+            padding: 10px;
+            font-size: 20px;
+            margin-bottom: 20px;
+        }
+        .custom-file-upload {
+            display: inline-block;
+            border: 1px solid #ccc;
+            padding: 6px 12px;
+            cursor: pointer;
+            margin-bottom: 20px;
+        }
+        input[type="file"] {
+            display: none;
+        }
+        button[type="submit"] {
+            padding: 10px 20px;
+            font-size: 20px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-right: 10px;
+        }
+        button[type="submit"]:hover {
+            background-color: #3e8e41;
+        }
+        button[type="submit"]:disabled {
+            background-color: #cccccc;
+            cursor: not-allowed;
+        }
+        button[type="button"] {
+            padding: 10px 20px;
+            font-size: 20px;
+            background-color: #f44336;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button[type="button"]:hover {
+            background-color: #d32f2f;
+        }
+    </style>
+</head>
+<body>
+    <h1>Share Employment Experience</h1>
+    <form method="post" action="{{ url_for('share_employment') }}">
+        <textarea id="text_experience" name="text_experience" placeholder="Enter your experience here" required></textarea>
+        <label for="image_experience" class="custom-file-upload">
+            Select Image
+        </label>
+        <input type="file" onchange="previewFile()" id="image_experience" name="image_experience" accept="image/*" required>
+		<img src="" height="200" alt="Image preview...">
+        <button type="submit" id="submit-btn" disabled>Submit</button>
+    </form>
+    <button onclick="window.location.href = '{{ url_for('dashboard') }}'">Back</button>
+	<script>
+		function previewFile() {
+			var preview = document.querySelector('img');
+			var file = document.querySelector('input[type=file]').files[0];
+			var reader = new FileReader();
+
+			reader.addEventListener("load", function () {
+				preview.src = reader.result;
+			}, false);
+
+			if (file) {
+				reader.readAsDataURL(file);
+			}
+		}
+	</script>
+    <script>
+        const submitBtn = document.getElementById("submit-btn");
+        const textarea = document.getElementById("text_experience");
+
+        textarea.addEventListener("input", () => {
+            if (textarea.value.trim() === "") {
+                submitBtn.disabled = true;
+            } else {
+                submitBtn.disabled = false;
+            }
+        });
+    </script>
+</body>
+</html>

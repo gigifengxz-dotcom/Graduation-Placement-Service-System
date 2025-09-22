@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Dashboard</title>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<style>
+		* {
+			box-sizing: border-box;
+			margin: 0;
+			padding: 0;
+			font-family: Arial, sans-serif;
+			font-size: 24px;
+		}
+
+		body {
+			background-color: #f2f2f2;
+		}
+
+		.header {
+			background-color: #333;
+			color: #fff;
+			display: flex;
+			flex-direction: row;
+			justify-content: space-between;
+			align-items: center;
+			padding: 20px;
+		}
+
+		.logout {
+			color: #fff;
+			text-decoration: none;
+			font-size: 20px;
+		}
+
+		.main {
+			display: flex;
+			flex-direction: column;
+			justify-content: center;
+			align-items: flex-start;
+			flex-wrap: wrap;
+			margin: 50px;
+		}
+		.uicer-section,
+		.alumni-section,
+		.admin-section {
+			background-color: #fff;
+			margin: 10px;
+			padding: 20px;
+			min-height: 200px;
+		    display: flex;
+		    flex-direction: column;
+		    justify-content: space-between;
+		}
+	</style>
+</head>
+<body>
+	<div class="header">
+		<h1>UIC Postgraduate Program Application System User Page</h1>
+		<a href="login.html" class="logout">Log Out</a>
+	</div>
+	<div class="main">
+		<div class="uicer-section">
+			<h2>UICer section</h2>
+			<div class="uicer-buttons">
+				<button class="uicer-button" onclick="window.location.href='/SearchGPA'">Search admission requirements</button>
+				<button class="uicer-button" onclick="window.location.href='Viewknowledgepoint.html'">View Knowledge point</button>
+				<button class="uicer-button" onclick="window.location.href='/viewyearlyreport'">View yearly report</button><br>
+				<button class="uicer-button" onclick="window.location.href='ProvideOfferInfo.html'">Provide university offer information</button>
+				<button class="uicer-button" onclick="window.location.href='/viewoffertime'">View offer time</button>
+				<button class="uicer-button" onclick="window.location.href='ChangePassword.html'">Change password</button>
+			</div>
+		</div>
+		<div class="alumni-section">
+			<h2>Alumni section</h2>
+			<div class="alumni-buttons">
+				<button class="alumni-button" onclick="window.location.href='Shareemploymentexp.html'">Share employment experience</button>
+				<button class="alumni-button" onclick="window.location.href='/provideknowledgepoint'">Provide knowledge point</button>
+			</div>
+		</div>
+		<div class="admin-section">
+			<h2>Admin section</h2>
+			<div class="admin-buttons">
+				<button class="admin-button" onclick="window.location.href='/generateyearlyreport'">Generate yearly report</button>
+			</div>
+		</div>
+	</div>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>Generate Yearly Report</title>
+  </head>
+  <style>
+        body {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+          height: 100vh;
+          margin: 0;
+          font-size: 30px;
+        }
+		.form-box {
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+			justify-content: center;
+			background-color: white;
+			padding: 20px;
+			margin-top: 50px;
+			width: 400px;
+			height: auto;
+			border-radius: 10px;
+			box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.2);
+			background-color: #F2F2F2;
+		}
+		select {
+			transform: scale(2);
+			margin: 25px;
+		    position: relative;
+		    left: 25px;
+		}
+        button {
+          height:75px;
+          width: 175px;
+          margin: 20px 0;
+          background-color: #4CAF50;
+          color: white;
+          border: none;
+          border-radius: 10px;
+          font-size: 30px;
+          cursor: pointer;
+        }
+        button:hover {
+          background-color: #3e8e41;
+        }
+      </style>
+  <body>
+    <h1>Year</h1>
+	<div class="form-box">
+	    <form method="post" action="{{ url_for('generate_report') }}">
+	      <select id="year" name="year">
+	        {% for year in years %}
+	          <option value="{{ year }}">{{ year }}</option>
+	        {% endfor %}
+	      </select>
+	      <br>
+	      <button type="submit">Generate report</button>
+	    </form>
+	</div>
+  </body>
+</html>

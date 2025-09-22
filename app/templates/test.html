@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<title>Show college or university programs</title>
+	<style>
+		body {
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+			justify-content: center;
+			height: 100vh;
+			margin: 0;
+		}
+		h1 {
+			font-size: 36px;
+			margin: 20px;
+		}
+		ul {
+			list-style: none;
+			padding: 0;
+			margin: 0;
+			text-align: left;
+			font-size: 24px;
+		}
+		li {
+			margin: 10px 0;
+		}
+		button {
+			margin: 20px;
+			padding: 10px 20px;
+			font-size: 20px;
+			border-radius: 5px;
+			border: none;
+			background-color: #0095ff;
+			color: #fff;
+			cursor: pointer;
+		}
+	</style>
+</head>
+<body>
+	<h1>GPA Range: {{ gpa }}</h1>
+	<ul>
+	{% for program in programs %}
+		<li>{{ program }}</li>
+	{% endfor %}
+	</ul>
+	<button onclick="location.href='UserPage.html'">Back</button>
+</body>
+</html>
+
+

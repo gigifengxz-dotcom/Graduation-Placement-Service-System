@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<!-- <html>
+<head>
+	<meta charset="UTF-8">
+	<title>Admission Requirements</title>
+	<style>
+		button {
+		  font-size: 24px;
+		  padding: 16px;
+		}
+	</style>
+</head>
+<body>
+	<button>Search GPA</button>
+	<button>Search College or University</button>
+</body>
+</html> -->
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<title>Search Admission Requirements</title>
+	<style>
+		.container {
+			display: flex;
+			flex-direction: column;
+			justify-content: center;
+			align-items: center;
+			height: 100vh;
+		}
+
+		/*button {*/
+		/*	font-size: 4em;*/
+		/*}*/
+		button {
+            height: 110px;
+            width: 200px;
+            margin-top: 50px;
+            font-size: 30px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #3E8E41;
+        }
+	</style>
+</head>
+<body>
+	<div class="container">
+		<a href="{{ url_for('SearchGPA') }}"><button>Search GPA</button></a>
+		<a href="{{ url_for('search_college') }}"><button>Search College or University</button></a>
+	</div>
+</body>
+</html>
+
+
+
+

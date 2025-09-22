@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Provide University Offer Information</title>
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            font-size: 30px;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin: 20px 0;
+        }
+        label {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: center;
+            margin: 10px 0;
+        }
+        input[type="text"], input[type="date"], input[type="file"] {
+            width: 300px;
+            height: 30px;
+            margin-left: 10px;
+        }
+
+        button[type="submit"], button {
+            margin: 20px 0;
+            font-size: 20px;
+            padding: 10px 20px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button[type="submit"]:hover, button:hover {
+            background-color: #3e8e41;
+        }
+    </style>
+</head>
+<body>
+    <h1>Provide University Offer Information</h1>
+    <form method="post" action="">
+        <label for="university_name">University Name:</label>
+        <input type="text" id="university_name" name="university_name" required>
+        <label for="program_name">Program Name:</label>
+        <input type="text" id="program_name" name="program_name" required>
+        <label for="offer_date">Offer Received Date:</label>
+        <input type="date" id="offer_date" name="offer_date" required>
+        <label for="offer_image" class="custom-file-upload">
+            Select Offer Image
+        </label>
+        <input type="file" id="offer_image" name="offer_image" accept="image/*" required>
+        <button type="submit">Upload</button>
+    </form>
+    <button onclick="window.location.href = 'UserPage.html'">Back</button>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Show offer time</title>
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            font-size: 30px;
+        }
+        .program-box {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background-color: #F2F2F2;
+            padding: 20px;
+            margin-top: 50px;
+            width: 500px;
+            height: auto;
+            border-radius: 10px;
+        }
+        .program-offer {
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+        .offertime {
+            font-size: 30px;
+            margin-bottom: 20px;
+        }
+        button {
+            height: 50px;
+            width: 150px;
+            margin-top: 50px;
+            font-size: 30px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #3E8E41;
+        }
+    </style>
+</head>
+<body>
+    <div class="program-box">
+        <h1 class="program-offer">Uiniversity program offer</h1>
+        <div class="offertime">Offer time: {{ offer_time }}</div>
+    </div>
+    <button onclick="window.location.href = '/'">Back</button>
+</body>
+</html>
